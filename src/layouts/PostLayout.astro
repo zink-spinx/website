@@ -1,0 +1,49 @@
+---
+import BaseLayout from './BaseLayout.astro';
+
+interface Props {
+  title: string;
+  description: string;
+  pubDate: Date;
+  updatedDate?: Date;
+  tags?: string[];
+}
+
+const { title, description, pubDate, updatedDate, tags = [] } = Astro.props;
+const dateStr = pubDate.toLocaleDateString('zh-CN', { year: 'numeric', month: 'long', day: 'numeric' });
+---
+<BaseLayout title={title} description={description}>
+  <article class="container-page max-w-3xl pt-16 pb-16">
+    <header class="mb-10 animate-fade-up">
+      <div class="flex items-center gap-3 text-sm text-zinc-500 font-mono">
+        <time datetime={pubDate.toISOString()}>{dateStr}</time>
+        {updatedDate && (
+          <>
+            <span>·</span>
+            <span>更新于 {updatedDate.toLocaleDateString('zh-CN')}</span>
+          </>
+        )}
+      </div>
+      <h1 class="mt-3 text-4xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+        <span class="gradient-text">{title}</span>
+      </h1>
+      <p class="mt-4 text-lg text-zinc-400">{description}</p>
+      {tags.length > 0 && (
+        <div class="mt-4 flex flex-wrap gap-1.5">
+          {tags.map((t) => (
+            <span class="rounded-md border border-white/10 bg-white/5 px-2 py-0.5 text-xs text-zinc-400 font-mono">#{t}</span>
+          ))}
+        </div>
+      )}
+    </header>
+
+    <div class="prose-dark">
+      <slot />
+    </div>
+
+    <div class="mt-16 pt-8 border-t border-white/5 flex justify-between text-sm">
+      <a href="/blog" class="text-zinc-400 hover:text-cyan-400 transition">← 返回博客</a>
+      <a href="/" class="text-zinc-400 hover:text-cyan-400 transition">首页 →</a>
+    </div>
+  </article>
+</BaseLayout>

@@ -1,0 +1,42 @@
+---
+// 装饰性背景层：网格 + 两处径向光晕。纯 CSS，零 JS。
+---
+<div aria-hidden="true" class="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
+  <div class="grid-layer"></div>
+  <div class="glow glow-cyan"></div>
+  <div class="glow glow-purple"></div>
+</div>
+
+<style>
+  .grid-layer {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+    background-size: 48px 48px;
+    mask-image: radial-gradient(ellipse at center, black 40%, transparent 80%);
+    -webkit-mask-image: radial-gradient(ellipse at center, black 40%, transparent 80%);
+  }
+
+  .glow {
+    position: absolute;
+    width: 40rem;
+    height: 40rem;
+    border-radius: 9999px;
+    filter: blur(120px);
+    opacity: 0.25;
+  }
+
+  .glow-cyan {
+    top: -10rem;
+    left: -10rem;
+    background: radial-gradient(circle, #22d3ee 0%, transparent 70%);
+  }
+
+  .glow-purple {
+    bottom: -10rem;
+    right: -10rem;
+    background: radial-gradient(circle, #a855f7 0%, transparent 70%);
+  }
+</style>
