@@ -1,15 +1,18 @@
 export const SITE = {
-  title: '占位名字',
-  tagline: '设计 / 开发 / 记录',
-  description: '一个个人作品集与博客 —— 在这里记录我构建的东西和学到的东西。',
-  author: '占位作者',
-  url: 'https://example.com',
+  title: 'Zink Systems',
+  tagline: 'Engineering Intelligence Into Reality',
+  description: `Zink Systems is a robotics-focused company building intelligent systems that interact with the real world.
+
+Founded by Zink, we focus on practical automation, machine intelligence, and scalable engineering.
+
+We believe the future is built, not imagined.`,
+  author: 'zink',
+  url: 'https://zinkmario.com',
 };
 
 export const SOCIAL = {
-  github: 'https://github.com/',
-  email: 'mailto:hello@example.com',
-  twitter: 'https://twitter.com/',
+  github: 'https://github.com/zink-spinx',
+  email: 'mailto:zink@spinx-tech.com',
 };
 
 export const NAV = [

@@ -1,22 +1,22 @@
 ---
 import SocialLinks from './SocialLinks.astro';
 import { SITE } from '../consts';
+
+const paragraphs = SITE.description.split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean);
 ---
 <section class="container-page pt-24 pb-16 sm:pt-32 sm:pb-24">
   <div class="max-w-3xl animate-fade-up">
-    <div class="mb-6 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-zinc-400">
-      <span class="inline-block h-1.5 w-1.5 rounded-full bg-emerald-400 shadow-[0_0_8px_rgba(52,211,153,0.8)]"></span>
-      目前状态：占位文本，比如"正在找工作"
-    </div>
-
     <h1 class="text-5xl sm:text-7xl font-extrabold tracking-tight leading-[1.05]">
-      你好，我是
-      <span class="gradient-text glow-text">{SITE.author}</span>
+      <span class="gradient-text glow-text">{SITE.title}</span>
     </h1>
 
-    <p class="mt-6 text-lg sm:text-xl text-zinc-400 leading-relaxed">
-      {SITE.description}
+    <p class="mt-4 text-xl sm:text-2xl text-zinc-300 font-medium">
+      {SITE.tagline}
     </p>
+
+    <div class="mt-8 space-y-4 text-base sm:text-lg text-zinc-400 leading-relaxed">
+      {paragraphs.map((p) => <p>{p}</p>)}
+    </div>
 
     <div class="mt-10 flex flex-wrap items-center gap-4">
       <a href="/projects"
