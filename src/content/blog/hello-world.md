@@ -1,37 +1,37 @@
 ---
-title: "你好，世界"
-description: "这是我的第一篇博客 —— 介绍一下这个站点，以及我打算在这里写什么。"
+title: "Hello, World"
+description: "The first post — a quick intro to this site and what I'll be writing about."
 pubDate: 2026-04-18
-tags: ["随笔", "开始"]
+tags: ["meta", "beginnings"]
 ---
 
-## 欢迎
+## Welcome
 
-这是我的第一篇博客。你可以把这篇文章删掉，然后在 `src/content/blog/` 目录下新建自己的 Markdown 文件。
+This is the first post on the Zink Systems blog. You can delete this file and drop your own Markdown files into `src/content/blog/`.
 
-## 支持的语法
+## Supported syntax
 
-这个博客基于 **Markdown / MDX**，所以常见的语法都能用：
+The blog is powered by **Markdown / MDX**, so the usual formatting all works:
 
-- 无序列表
-- **加粗** 和 *斜体*
-- [超链接](https://astro.build)
-- `行内代码`
+- Unordered lists
+- **Bold** and *italic*
+- [Links](https://astro.build)
+- `Inline code`
 
-### 代码块
+### Code blocks
 
 ```typescript
 function greet(name: string): string {
-  return `你好，${name}！`;
+  return `Hello, ${name}!`;
 }
 
-console.log(greet("世界"));
+console.log(greet("world"));
 ```
 
-### 引用
+### Blockquotes
 
-> 最好的写作是那些让你觉得自己变聪明了的文字。
+> The best writing leaves the reader a little sharper than they were before.
 
-## 接下来
+## What's next
 
-每篇文章前面都有一段 frontmatter，用来声明标题、描述、发布日期、标签等。只要这段写对，新文章就会自动出现在博客列表里。
+Every post starts with a frontmatter block declaring title, description, publish date, and tags. Get that right and the post shows up in the blog list automatically.

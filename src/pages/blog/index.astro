@@ -6,14 +6,14 @@ import PostCard from '../../components/PostCard.astro';
 const posts = (await getCollection('blog', ({ data }) => !data.draft))
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 ---
-<BaseLayout title="博客" description="我的技术笔记与思考。">
+<BaseLayout title="Blog" description="Engineering notes and thoughts.">
   <section class="container-page pt-20 pb-12">
     <p class="text-xs font-mono text-purple-400 mb-2">// BLOG</p>
     <h1 class="text-5xl sm:text-6xl font-extrabold tracking-tight">
-      <span class="gradient-text">文章</span>
+      <span class="gradient-text">Writing</span>
     </h1>
     <p class="mt-4 text-lg text-zinc-400 max-w-2xl">
-      关于开发、设计以及路上遇到的坑。
+      On engineering, systems, and what I learn along the way.
     </p>
   </section>
 
@@ -30,7 +30,7 @@ const posts = (await getCollection('blog', ({ data }) => !data.draft))
       ))}
     </div>
     {posts.length === 0 && (
-      <p class="text-zinc-500 text-center py-20">还没有文章。在 <code class="text-cyan-400">src/content/blog/</code> 添加 Markdown 文件吧。</p>
+      <p class="text-zinc-500 text-center py-20">No posts yet. Add a Markdown file under <code class="text-cyan-400">src/content/blog/</code>.</p>
     )}
   </section>
 </BaseLayout>

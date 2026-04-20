@@ -35,13 +35,13 @@ const { title, description, tech, repo, demo } = project.data;
         {repo && (
           <a href={repo} target="_blank" rel="noopener"
              class="inline-flex items-center gap-2 rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm hover:border-cyan-400/50 hover:bg-white/10 transition">
-            查看仓库 →
+            View Repo →
           </a>
         )}
         {demo && (
           <a href={demo} target="_blank" rel="noopener"
              class="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-cyan-400 to-purple-500 px-4 py-2 text-sm font-semibold text-black hover:opacity-90 transition">
-            在线演示 →
+            Live Demo →
           </a>
         )}
       </div>
@@ -52,7 +52,7 @@ const { title, description, tech, repo, demo } = project.data;
     </div>
 
     <div class="mt-16 pt-8 border-t border-white/5">
-      <a href="/projects" class="text-zinc-400 hover:text-cyan-400 transition">← 返回项目</a>
+      <a href="/projects" class="text-zinc-400 hover:text-cyan-400 transition">← Back to Projects</a>
     </div>
   </article>
 </BaseLayout>

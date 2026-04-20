@@ -6,14 +6,14 @@ import ProjectCard from '../../components/ProjectCard.astro';
 const projects = (await getCollection('projects'))
   .sort((a, b) => b.data.order - a.data.order);
 ---
-<BaseLayout title="项目" description="我构建过的东西。">
+<BaseLayout title="Projects" description="Things I've built.">
   <section class="container-page pt-20 pb-12">
     <p class="text-xs font-mono text-cyan-400 mb-2">// PROJECTS</p>
     <h1 class="text-5xl sm:text-6xl font-extrabold tracking-tight">
-      <span class="gradient-text">作品集</span>
+      <span class="gradient-text">Portfolio</span>
     </h1>
     <p class="mt-4 text-lg text-zinc-400 max-w-2xl">
-      这里是我做过或正在做的项目 —— 从实验性原型到上线产品。
+      Projects I've shipped or am working on — from experimental prototypes to production systems.
     </p>
   </section>
 
@@ -31,7 +31,7 @@ const projects = (await getCollection('projects'))
       ))}
     </div>
     {projects.length === 0 && (
-      <p class="text-zinc-500 text-center py-20">还没有项目。在 <code class="text-cyan-400">src/content/projects/</code> 添加 Markdown 文件吧。</p>
+      <p class="text-zinc-500 text-center py-20">No projects yet. Add a Markdown file under <code class="text-cyan-400">src/content/projects/</code>.</p>
     )}
   </section>
 </BaseLayout>

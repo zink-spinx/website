@@ -3,38 +3,38 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import SocialLinks from '../components/SocialLinks.astro';
 import { SITE } from '../consts';
 ---
-<BaseLayout title="关于" description={`关于 ${SITE.author}`}>
+<BaseLayout title="About" description={`About ${SITE.title}`}>
   <section class="container-page max-w-3xl pt-20 pb-16">
     <p class="text-xs font-mono text-cyan-400 mb-2">// ABOUT</p>
     <h1 class="text-5xl sm:text-6xl font-extrabold tracking-tight">
-      关于<span class="gradient-text">我</span>
+      About <span class="gradient-text">Zink Systems</span>
     </h1>
 
     <div class="prose-dark mt-10">
       <p>
-        这里写你自己的故事。比如：
+        <strong>Zink Systems</strong> is a robotics-focused company building intelligent systems that interact with the real world.
       </p>
       <p>
-        我是 <strong>{SITE.author}</strong>，占位介绍 —— 一段 2-3 句话告诉访客你是谁、你在做什么、你关心什么。
+        Founded by Zink, we focus on practical automation, machine intelligence, and scalable engineering. We believe the future is built, not imagined.
       </p>
 
-      <h2>我做什么</h2>
+      <h2>What we do</h2>
       <ul>
-        <li>占位能力 1（比如：全栈 Web 开发）</li>
-        <li>占位能力 2（比如：独立产品设计）</li>
-        <li>占位能力 3（比如：技术写作）</li>
+        <li>Robotics & physical automation</li>
+        <li>Machine intelligence and autonomous systems</li>
+        <li>Scalable engineering infrastructure</li>
       </ul>
 
-      <h2>经历</h2>
+      <h2>Principles</h2>
       <ul>
-        <li><strong>2024 – 现在</strong> · 占位职位 @ 占位公司</li>
-        <li><strong>2022 – 2024</strong> · 占位职位 @ 占位公司</li>
-        <li><strong>2018 – 2022</strong> · 占位学校，占位专业</li>
+        <li><strong>Build, don't imagine.</strong> Working systems over grand plans.</li>
+        <li><strong>Engineering discipline.</strong> Reliability, iteration, and measurable outcomes.</li>
+        <li><strong>Reality-first.</strong> The real world is the final test.</li>
       </ul>
 
-      <h2>联系</h2>
+      <h2>Contact</h2>
       <p>
-        欢迎通过下面的任意方式找我。
+        Reach out through any of the channels below.
       </p>
     </div>
 

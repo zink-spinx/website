@@ -16,8 +16,8 @@ export const SOCIAL = {
 };
 
 export const NAV = [
-  { href: '/', label: '首页' },
-  { href: '/projects', label: '项目' },
-  { href: '/blog', label: '博客' },
-  { href: '/about', label: '关于' },
+  { href: '/', label: 'Home' },
+  { href: '/projects', label: 'Projects' },
+  { href: '/blog', label: 'Blog' },
+  { href: '/about', label: 'About' },
 ];

@@ -10,7 +10,7 @@ interface Props {
 }
 
 const { title, description, pubDate, updatedDate, tags = [] } = Astro.props;
-const dateStr = pubDate.toLocaleDateString('zh-CN', { year: 'numeric', month: 'long', day: 'numeric' });
+const dateStr = pubDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
 ---
 <BaseLayout title={title} description={description}>
   <article class="container-page max-w-3xl pt-16 pb-16">
@@ -20,7 +20,7 @@ const dateStr = pubDate.toLocaleDateString('zh-CN', { year: 'numeric', month: 'l
         {updatedDate && (
           <>
             <span>·</span>
-            <span>更新于 {updatedDate.toLocaleDateString('zh-CN')}</span>
+            <span>Updated {updatedDate.toLocaleDateString('en-US')}</span>
           </>
         )}
       </div>
@@ -42,8 +42,8 @@ const dateStr = pubDate.toLocaleDateString('zh-CN', { year: 'numeric', month: 'l
     </div>
 
     <div class="mt-16 pt-8 border-t border-white/5 flex justify-between text-sm">
-      <a href="/blog" class="text-zinc-400 hover:text-cyan-400 transition">← 返回博客</a>
-      <a href="/" class="text-zinc-400 hover:text-cyan-400 transition">首页 →</a>
+      <a href="/blog" class="text-zinc-400 hover:text-cyan-400 transition">← Back to Blog</a>
+      <a href="/" class="text-zinc-400 hover:text-cyan-400 transition">Home →</a>
     </div>
   </article>
 </BaseLayout>
